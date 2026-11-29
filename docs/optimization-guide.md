@@ -1,6 +1,6 @@
 # Optimisation post-root (Tizen 5.0, ~1.8 Go RAM)
 
-Source : guide technique "Performance Optimization, Ad Blocking & 0 W Standby Power" (Tizen 5.0), vérifié en pratique sur une TV réelle de ce dépôt.
+Source : guide "Samsung Smart TV (Tizen 5.0): Performance Optimization, Ad Blocking & 0 W Standby Power Guide" publié par [u/Money-Ad-9907](https://www.reddit.com/user/Money-Ad-9907/) sur r/Tizen — [« Root guide for TV QE65Q70RAT, FW ver TMSMDEUC15100 »](https://www.reddit.com/r/Tizen/comments/1y7dkos/root_guide_for_tv_qe65q70rat_fw_ver_tmsmdeuc15100/). Reproduit ici en version structurée et vérifié en pratique sur une TV réelle de ce dépôt — tous les crédits du travail d'optimisation reviennent à l'auteur original ci-dessus.
 
 ## Principe général
 

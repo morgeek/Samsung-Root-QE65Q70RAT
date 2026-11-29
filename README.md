@@ -2,7 +2,7 @@
 
 Root USB-boot pour TV Samsung Tizen (QE65Q70RAT, châssis "Samsung Muse Series", ARMv7, Tizen 5.0), build via Nix dans un LXC Proxmox, avec guide d'optimisation/debloat et image prête à l'emploi pour la communauté.
 
-Basé sur [Luminger/samsung-tv-usb-root](https://github.com/Luminger/samsung-tv-usb-root). Ce dépôt documente :
+Basé sur [Luminger/samsung-tv-usb-root](https://github.com/Luminger/samsung-tv-usb-root) pour l'exploit de root USB, et sur le guide d'optimisation/debloat publié par [u/Money-Ad-9907](https://www.reddit.com/user/Money-Ad-9907/) sur r/Tizen (["Root guide for TV QE65Q70RAT, FW ver TMSMDEUC15100"](https://www.reddit.com/r/Tizen/comments/1y7dkos/root_guide_for_tv_qe65q70rat_fw_ver_tmsmdeuc15100/)). Ce dépôt documente :
 - le processus de build reproductible (Nix, dans un conteneur Proxmox),
 - l'optimisation post-root (debloat, 0 W veille),
 - la reconnaissance système complète (services, ports, stockage, tuner DVB),
